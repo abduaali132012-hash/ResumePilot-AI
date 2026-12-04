@@ -46,6 +46,9 @@ or REST API experience without resume evidence.
 - This is decision-support guidance, not a hiring decision or a guarantee of
   ATS approval, an interview, or employment.
 - Missing resume evidence does not prove that a candidate lacks a skill.
+- Protected or personal characteristics are not qualifications; the skill
+  does not infer or score them and flags them if a posting treats them as
+  requirements.
 - AI output can be inaccurate; verify all claims, quotes, and recommendations.
 - Avoid sharing personal candidate information unless you are comfortable
   sharing it with the AI service you use.

@@ -182,6 +182,22 @@ Once live, you can:
    - Revoke old tokens regularly
    - Use minimal scopes (`repo` only)
 
+## ⚛️ React/Vite SPA Configuration
+
+The React/Vite frontend is a separate app from the Streamlit deployment above.
+Configure its Supabase values in a local `.env` file (copy `.env.example`) and
+in the frontend host's build environment before running `npm run build`:
+
+```text
+VITE_SUPABASE_URL=https://your-project-id.supabase.co
+VITE_SUPABASE_ANON_KEY=your-supabase-anon-key
+```
+
+Vite embeds `VITE_*` values in browser assets, so the Supabase anon key is
+public and must not be treated as a secret. Never use a `service_role` key in
+frontend variables. Enable and verify appropriate Row Level Security policies
+for the tables accessed by the frontend.
+
 ---
 
 ## 🎯 Next Steps After Deployment

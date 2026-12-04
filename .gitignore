@@ -33,6 +33,8 @@ __pycache__/
 .venv/
 venv/
 .env
+.env.*
+!.env.example
 .ipynb_checkpoints/
 
 # ---------- AI models (never push large weights to GitHub) ----------
